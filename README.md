@@ -52,30 +52,7 @@ portfolio/
 │   ├── icons/
 │
 │── README.md         # Project documentation
-```
-
 ---
-
-## 🚀 How to Run Locally
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/your-username/portfolio.git
-```
-
-2. Open the project folder:
-
-```bash
-cd portfolio
-```
-
-3. Run the project:
-
-* Open `index.html` in your browser
-
----
-
 ## 📬 Contact
 
 * 📧 Email: [ayushsrivastava.4642@gmail.com]
