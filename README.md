@@ -7,7 +7,7 @@ This project represents my work, skills, and projects in a visually engaging and
 
 ## 🔗 Live Demo
 
-👉 https://potfolio-179hiwonf-ayush-4642s-projects.vercel.app
+👉 [https://potfolio-179hiwonf-ayush-4642s-projects.vercel.app](https://potfolio-frwuvit9m-ayush-4642s-projects.vercel.app/)
 
 ---
 
